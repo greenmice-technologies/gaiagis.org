@@ -56,4 +56,4 @@ The upstream dataset release has not been established here. The review date is n
 
 Use the result table for readers who want to inspect the figures and a chart for those who want a quick comparison. Keep the query and the data source in the notebook so readers can see what went into the result. When the analysis is ready, a Gaia GIS notebook can be published with a workspace or exported as HTML or PDF.
 
-[Explore notebooks](/en/product/notebook/) · [Create a workspace with the sample data](/en/tutorials/01-first-workspace/) · [Browse all use cases](/en/use-cases/)
+[Explore notebooks](/en/#notebook) · [Create a workspace with the sample data](/en/tutorials/01-first-workspace/) · [Browse all use cases](/en/use-cases/)

@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="{{ site.Language.Lang }}">
+  <head>
+    <meta charset="utf-8">
+    <title>{{ .Title }} | {{ site.Title }}</title>
+    <meta name="robots" content="noindex">
+    <link rel="canonical" href="{{ site.Home.Permalink }}">
+    <script>location.replace({{ .Params.to }});</script>
+    <meta http-equiv="refresh" content="0; url={{ .Params.to }}">
+  </head>
+  <body>
+    <p>This page is now part of <a href="{{ .Params.to }}">the home page</a>.</p>
+  </body>
+</html>

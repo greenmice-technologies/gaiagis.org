@@ -82,4 +82,4 @@ Reference editions also differ: L1–L8 refer to 2611A1, effective 29 October 20
 
 For a regional atlas, site map series, or technical handover, start with the pages the reader needs. Then define shared layers, per-page extents, and the information each sheet must carry.
 
-[Explore print production](/en/product/print/) · [Read the layout guide](/en/manuals/print-layouts/) · [Discuss your map series](/en/contact/)
+[Explore print production](/en/#print) · [Read the layout guide](/en/manuals/print-layouts/) · [Discuss your map series](/en/#contact)

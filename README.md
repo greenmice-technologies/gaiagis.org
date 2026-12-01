@@ -8,7 +8,7 @@ This repository is the only place where Gaia is described in prose: what the pro
 
 - Do not keep product pages, manuals, or screen maps in `gaia-api`.
 - One exception: product direction (decisions and roadmap) stays in `gaia-api/docs/`, because this repository is public. Do not add it here.
-- Access to Gaia GIS is on request: public pages point to `/en/install/` and give no install command. `static/install.sh` stays published for people who have access; it clones the private installer repository [github.com/greenmice-technologies/gaia](https://github.com/greenmice-technologies/gaia), where requirements and configuration stay. Do not copy them onto this site.
+- Access to Gaia GIS is on request: public pages point to the Request access section of the home page (`/en/#access`) and give no install command. `static/install.sh` stays published for people who have access; it clones the private installer repository [github.com/greenmice-technologies/gaia](https://github.com/greenmice-technologies/gaia), where requirements and configuration stay. Do not copy them onto this site.
 - A change in `gaia-api` that alters a screen is finished when the matching guide page here is updated.
 - English is the maintained baseline. Publish another language only after an editorial review, and add it to `config/_default/hugo.yaml` only when its content exists.
 
@@ -24,12 +24,16 @@ One line of communication, shared with the app (`gaia-api`):
 
 ## Content
 
-- `content/en/_index.md` and `data/en/home/hero.yaml` — home page
-- `content/en/product/` — Notebook, Layers, Print
+Product presentation is a single page; documentation keeps one page per topic.
+
+- `content/en/_index.md` and `data/en/home/hero.yaml` — home page: product, layers, notebook, print, sharing, request access (with network requirements), FAQ, contact and company details
+- `config/_default/menus.en.yaml` — menus; the home sections are reached by anchor
+- `content/en/product/`, `install.md`, `about.md`, `contact.md`, `faq.md` — former URLs only: each redirects to its section of the home page (`to` in the front matter, `layouts/redirect.html`). Installations link to some of them from Settings, so keep them. Do not write content there
 - `content/en/manuals/` — user and administration guides
 - `content/en/tutorials/` — step-by-step walkthroughs, with screenshots generated from the app
-- `content/en/install.md` — how to request access, and network requirements
-- `content/en/about.md`, `contact.md`, `faq.md`, `privacy.md`, `terms.md`, `cookies.md` — pages linked by default from an installation's Settings
+- `content/en/use-cases/`, `releases.md` — examples and release notes
+- `content/en/privacy.md`, `terms.md`, `cookies.md` — legal pages, linked by default from an installation's Settings
+- `archive/` — the pages as they were before the single page; Hugo does not build it
 - `data/app-screens.json` — the screens of the app that the guides must cover
 
 ## Keeping the guides aligned with the app

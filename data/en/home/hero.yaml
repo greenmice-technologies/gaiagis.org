@@ -4,4 +4,6 @@ text: 'Analyse with SQL, design the map, publish the page or print the sheet. Ga
 buttons:
   - label: 'See an example'
     link: '/en/use-cases/population-notebook/'
+  - label: 'Request access'
+    link: '/en/#access'
 image: 'images/gaia-gis.png'

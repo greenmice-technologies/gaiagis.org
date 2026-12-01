@@ -1,51 +1,63 @@
 main:
-  - name: Product
-    pageRef: /product
+  - name: Layers
+    url: "/en/#layers"
     weight: 10
+  - name: Notebook
+    url: "/en/#notebook"
+    weight: 20
+  - name: Print
+    url: "/en/#print"
+    weight: 30
   - name: Use Cases
     pageRef: /use-cases
-    weight: 20
+    weight: 40
   - name: Docs
     pageRef: /manuals
-    weight: 30
+    weight: 50
+  - name: FAQ
+    url: "/en/#faq"
+    weight: 60
+  - name: Contact
+    url: "/en/#contact"
+    weight: 70
 buttons:
   - name: Request access
-    pageRef: /install
+    url: "/en/#access"
     weight: 10
 footer:
   - name: Home
     pageRef: /
     weight: 10
   - name: Product
-    pageRef: /product
+    url: "/en/#overview"
     weight: 20
   - name: Use Cases
     pageRef: /use-cases
-    weight: 25
+    weight: 30
   - name: Docs
     pageRef: /manuals
-    weight: 30
+    weight: 40
   - name: Releases
     pageRef: /releases
-    weight: 40
-  - name: Request access
-    pageRef: /install
     weight: 50
-  - name: About
-    pageRef: /about
+  - name: Request access
+    url: "/en/#access"
     weight: 60
-  - name: FAQ
-    pageRef: /faq
+  - name: About
+    url: "/en/#about"
     weight: 70
-  - name: Contact
-    pageRef: /contact
+  - name: FAQ
+    url: "/en/#faq"
     weight: 80
+  - name: Contact
+    url: "/en/#contact"
+    weight: 90
   - name: Privacy
     pageRef: /privacy
-    weight: 90
+    weight: 100
   - name: Terms
     pageRef: /terms
-    weight: 100
+    weight: 110
   - name: Cookies
     pageRef: /cookies
-    weight: 110
+    weight: 120

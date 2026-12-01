@@ -9,7 +9,7 @@ Greenmice Technologies S.r.l. publishes this website and Gaia GIS. This page cov
 
 ## This website
 
-If you email [info@gaiagis.org](mailto:info@gaiagis.org), we use what you send (your address, and whatever you write) to answer you. We keep it for as long as that correspondence, and any legal duty that follows from it, requires.
+If you email [info@greenmice.it](mailto:info@greenmice.it), we use what you send (your address, and whatever you write) to answer you. We keep it for as long as that correspondence, and any legal duty that follows from it, requires.
 
 This website does not run analytics or advertising cookies. Pages are static files.
 
@@ -23,6 +23,6 @@ A new installation links here, and to the other pages on this site, until an adm
 
 Under the GDPR you can ask for access, correction, deletion, restriction, objection, and portability of personal data we hold about you from this website.
 
-For a request about this website, write to [info@gaiagis.org](mailto:info@gaiagis.org).
+For a request about this website, write to [info@greenmice.it](mailto:info@greenmice.it).
 
 Greenmice Technologies S.r.l., Piazzale delle Provincie 8, 00162 Rome, Italy. VAT ID 14580451004.

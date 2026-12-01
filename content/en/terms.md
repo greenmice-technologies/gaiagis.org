@@ -9,7 +9,7 @@ These terms cover gaiagis.org and the Gaia GIS software published from it. Green
 
 ## The website
 
-You may read these pages. They describe the product as it is. The application packages are not available for public download; see [how to request access](/en/install/).
+You may read these pages. They describe the product as it is. The application packages are not available for public download; see [how to request access](/en/#access).
 
 ## The software
 
@@ -19,6 +19,6 @@ A new installation links its sign-in page and footer to the pages on this websit
 
 ## Contact
 
-Questions about these terms: [info@gaiagis.org](mailto:info@gaiagis.org).
+Questions about these terms: [info@greenmice.it](mailto:info@greenmice.it).
 
 Greenmice Technologies S.r.l., Piazzale delle Provincie 8, 00162 Rome, Italy. VAT ID 14580451004.

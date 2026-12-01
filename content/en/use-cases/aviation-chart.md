@@ -29,7 +29,7 @@ The workspace uses five synthetic vector layers: islands, airspace sectors, rout
 
 <img class="screenshot" src="/images/use-cases/northhaven-editor.webp" alt="Gaia GIS editor showing the five Northhaven layers beside the example map" width="1440" height="920" loading="lazy" decoding="async">
 
-[Explore how layers are imported, edited, and styled](/en/product/layers/).
+[Explore how layers are imported, edited, and styled](/en/#layers).
 
 ## Why these symbols work together
 
@@ -57,4 +57,4 @@ This is a product demonstration, not an operational chart or a customer deployme
 
 [Create a workspace](/en/tutorials/01-first-workspace/), prepare your layers, then follow the [print layout guide](/en/manuals/print-layouts/). The synthetic source layers are not included as a downloadable project; the PDF is provided for inspecting the output.
 
-[Discuss a cartographic deliverable](/en/contact/) · [Explore print layouts](/en/product/print/) · [Browse all use cases](/en/use-cases/)
+[Discuss a cartographic deliverable](/en/#contact) · [Explore print layouts](/en/#print) · [Browse all use cases](/en/use-cases/)

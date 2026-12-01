@@ -22,7 +22,7 @@ contentStatus: canonical-en
 
 ## Administration
 
-- [Request access to Gaia GIS](/en/install/). See network requirements for an installation.
+- [Request access to Gaia GIS](/en/#access). See network requirements for an installation.
 - [Administration guides](administration/). Manage users, authorities, and sign-in providers.
 
 [See what changed in recent releases](/en/releases/).
