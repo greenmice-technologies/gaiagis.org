@@ -62,10 +62,12 @@ Select **+** (**Add style**). The list shows only the rules that fit the layer's
 
 Adding a saved style copies its rules into the layer.
 
-## Rename or delete a saved style
+## Rename, duplicate, publish or delete a saved style
 
 Saved styles are managed in the same **Add style** list, with the buttons next to each name. The three built-in styles do not have them.
 
+- **Duplicate** makes a copy named *Name (copy)* in the same organization, or private if the style has none. The copy is independent: changing one does not change the other.
+- **Publish to all users** asks you to confirm, then adds a public copy that every user of the instance sees in their **Add style** list. The copy belongs to no organization and has you as its author; your own style stays as it is, and later changes to either do not reach the other. The button is not shown on a style that is already public.
 - **Rename** asks for the new name.
 - **Delete** asks you to confirm. Layers that already use the style do not change.
 

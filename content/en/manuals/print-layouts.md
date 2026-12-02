@@ -13,9 +13,11 @@ verifiedAgainst: "0d477bd0"
 
 ## Layouts panel
 
-In the [editor](workspaces/workspace-editor.md), the **Layouts** tab of the left rail lists the print layouts of the workspace. It is the way into the Layout Studio: select a layout to open it in the **Layout Studio** window over the editor. Select **+** for a menu: **New** creates an empty layout, **New atlas from a layer…** opens the atlas wizard (see below), and, in a workspace that belongs to an organization, **New from template…** starts from a saved template (see below). The first icon in the panel header switches between a list of names and thumbnails of each layout's first page.
+In the [editor](workspaces/workspace-editor.md), the **Layouts** tab of the left rail lists the print layouts of the workspace. It is the way into the Layout Studio: select a layout to open it in the **Layout Studio** window over the editor. Select **+** for a menu: **New** creates an empty layout, **New atlas from a layer…** opens the atlas wizard (see below), and **New from template…** starts from a saved template or a published layout (see below). The first icon in the panel header switches between a list of names and thumbnails of each layout's first page.
 
-Point at a layout and select the bin, or focus the row and press Delete or Backspace. Gaia asks for confirmation, naming the layout, before it is removed. If that layout is open in the Layout Studio, the window closes.
+Point at a layout to show its actions. **Duplicate** (two squares) adds a copy named *Name (copy)* to the same workspace. **Publish to all users** (arrow up) asks you to confirm and then makes a public copy outside any workspace, with you as author; the original stays where it is and later changes to either do not reach the other. In the published copy, references to map layers are not kept by id: the names of the layers it uses are stored with it so they can be matched by name when the layout is used in a workspace. A published layout appears in **New from template…** (see below).
+
+Select the bin, or focus the row and press Delete or Backspace. Gaia asks for confirmation, naming the layout, before it is removed. If that layout is open in the Layout Studio, the window closes.
 
 The **…** menu in the panel header holds **Import → From JSON**, which opens a layout from a JSON file in the studio.
 
@@ -23,7 +25,7 @@ The **…** menu in the panel header holds **Import → From JSON**, which opens
 
 A template is a copy of a layout kept by the organization, to start new layouts from. In the Layout Studio, open the **Document settings** tab, select **Save as template** (the bookmark icon in the panel header) and give it a name. Everyone in the organization can use it, with all the content of its pages. Saving needs a role that can edit in the organization. Later changes to the layout do not change the template.
 
-**New from template…** shows the templates of the organization with a picture of their first page. Select one to create a layout with the name of the template and open it. The layout is a copy of its own:
+**New from template…** shows the templates of the organization (if the workspace belongs to one) with a picture of their first page, and under **Published by users** the layouts that users published to everyone, with their author. A published layout is used like a template. Select one to create a layout with the name of the template and open it. The layout is a copy of its own:
 
 - Maps show the current view of the editor map.
 - A layer the template refers to (in a map, a legend, a table or a chart) is taken from the layer of this map with the same name. If there is none, the reference is left out. If several layers share the name, the first one is used.
@@ -79,7 +81,7 @@ In the panel header, **Save as JSON** (file with an arrow) downloads the layout 
 
 ## Styling
 
-A new empty layout starts from the workspace appearance colours and fonts when those are set. If the workspace appearance changes later, Layout Studio can signal it; update the kit and Apply to restyle. In the atlas wizard you can choose to use the workspace colours and fonts on top of the preset. The second tab, **Theme**, holds the design tokens of the layout: the brand colors, the heading, body and mono fonts, and the text sizes. At the top, a palette generator fills the colors from one base color:
+A new empty layout starts from the workspace appearance colours and fonts when those are set. If the workspace appearance changes later, Layout Studio can signal it; update the kit and Apply to restyle. In the atlas wizard, **Use workspace colours and fonts** is on by default and puts the workspace colours and fonts on top of the preset; clear it to keep the preset's own look. The accent colour has a colour picker and a hex field. The second tab, **Theme**, holds the design tokens of the layout: the brand colors, the heading, body and mono fonts, and the text sizes. At the top, a palette generator fills the colors from one base color:
 
 - Choose the **Base colour** and a **Harmony** (analogous, monochrome, complementary, split-complementary or triadic), then **Generate palette**: the base color becomes the primary, secondary and accent follow the harmony, and the neutrals derive from the primary.
 - **Brand** fills the colors from the brand of the application.
@@ -87,7 +89,7 @@ A new empty layout starts from the workspace appearance colours and fonts when t
 
 Two icons at the end of the panel header act on the tokens:
 
-- **Apply to document** (check) updates only colours, fonts and sizes that follow a role (or that still match the application default). Values you set by hand stay as they are. Apply does not turn page backgrounds or frames on.
+- **Apply to document** (check) updates only colours, fonts and sizes that follow a role (or that still match the application default). Values you set by hand stay as they are. Apply does not turn page backgrounds or frames on. On a long document the button shows a busy state while the pages are restyled.
 - **Reset** (counter-clockwise arrow) restores the kit defaults.
 
 Token changes, including Apply, take part in Undo and Redo.
@@ -170,7 +172,7 @@ In the facing-pages view the pages are shown side by side like an open book: the
 ## Save and export
 
 - The top bar shows the state of the layout, for example **Saved**, **Saving…** or **Unsaved changes**. **Save** appears when there is something to save.
-- **Print PDF** produces the PDF and shows it in a preview window, where you can move between pages and zoom. Select **Download PDF** to save it.
+- **Print PDF** produces the PDF and shows it in a preview window, where you can move between pages and zoom. Select **Download PDF** to save it. While the PDF is being produced the toolbar shows the elapsed time and, after a first export in the session, the time that export took as an estimate with a progress bar.
 - **Export images** saves each page as **PNG**, **JPG** or **SVG**, at the resolution set in **Export DPI**. A single page is saved under the name of the layout; with several pages, each file name ends with the page number in the layout.
 
 To export a GeoPDF, a PDF that keeps the map's geographic information, open the command palette with **⌘K** in the editor and choose **Export Geospatial PDF**.
