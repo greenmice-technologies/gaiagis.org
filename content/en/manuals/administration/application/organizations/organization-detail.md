@@ -1,12 +1,14 @@
 ---
-draft: true
 title: "Organization page"
 description: "An organization as an administrator sees it."
 translationKey: "admin-organization-detail"
 weight: 10
 appScreen:
   - "/admin/organizations/:id/view"
-contentStatus: needs-review
+contentStatus: verified
+verifiedAgainst: "b865d80d"
 ---
 
-Open an organization from the administration list. The page shows the same information as the [organization page](../../../organizations/organization-detail.md) that members see: its name, address, picture, and workspaces.
+Open **Administration**, then **Access**, then **Organizations**. Search by name or change the order with **Sort**, and select an organization or **View** in its menu.
+
+The page shows the same information as the [organization page](../../../organizations/organization-detail.md) that members see: name, address, pictures, plan, description, members and workspaces. As an administrator you can select **Edit** on any organization.

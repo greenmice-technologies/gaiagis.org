@@ -318,7 +318,7 @@
     },
     {
       "id": "/admin/docs",
-      "name": "API docs",
+      "name": "API",
       "area": "administration",
       "access": "admin"
     },

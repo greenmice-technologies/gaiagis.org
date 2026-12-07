@@ -1,22 +1,19 @@
 ---
-draft: true
 title: "Health"
 description: "Check that the application and the services it depends on are running."
 translationKey: "health"
 weight: 20
 appScreen:
   - "/admin/health"
-contentStatus: needs-review
+contentStatus: verified
+verifiedAgainst: "b865d80d"
 ---
 
-Open **Administration**, then **Monitoring**, then **Health**.
+Open **Administration**, then **Monitoring**, then **Health**. The page is titled **Health Checks**.
 
-The page reports whether the application and the services it depends on, such as the database and mail, are running.
+It lists the application and the services it depends on, such as **Database**, **Email** and **Disk space**, each with its status: `UP`, `DOWN`, `OUT_OF_SERVICE` or `UNKNOWN`. The menu of a row opens its details. The refresh button at the top checks again.
 
 ## When there is nothing to show
 
-The page tells three situations apart:
-
-- **Healthy, unhealthy or unknown** — each service is listed with its status.
-- **No indicators** — the service answered but reported no health indicators.
-- **Could not be checked** — the request failed. The page says so and offers **Try again**. If an earlier result was already on screen, it stays, and a message warns that it may be out of date.
+- If the application reports no health checks, the page says **No health checks available**.
+- If the check fails, the page says that health could not be checked and offers **Try again**. If an earlier result was already on screen, it stays, and a message warns that it may be out of date.

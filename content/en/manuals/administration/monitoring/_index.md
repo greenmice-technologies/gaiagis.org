@@ -1,5 +1,4 @@
 ---
-draft: true
 title: "Monitoring"
 description: "How the application is running, who is signed in, and how to call it."
 translationKey: "manuals-admin-monitoring"
@@ -12,4 +11,4 @@ contentStatus: canonical-en
 - [Configuration](configuration.md)
 - [Logs](logs.md)
 - [User tracker](user-tracker.md)
-- [API docs](api-docs.md)
+- [API](api-docs.md)
