@@ -17,9 +17,7 @@ The editor opens when you create a workspace or select one from a list.
 - **Close** returns to your workspaces.
 - **Save status** next to the buttons reads *Saving…*, *Unsaved changes*, *Saved 14:32* (the time of the last save) or *Not saved* in red when the last save failed. After a failure the **Save** button stays available and a message explains what went wrong.
 
-Export and the status of the workspace are panels on the left strip, below.
-
-See [Share, preview, and export](share-and-export.md).
+Who can see the workspace is in [Workspace settings](workspace-settings.md), not its own panel. Export is its own panel. See [Share, preview, and export](share-and-export.md).
 
 ## Panels
 
@@ -32,11 +30,10 @@ The strip on the left edge opens one panel at a time:
 | [Layouts](../print-layouts.md) | Print layouts and atlases |
 | [Assets](assets.md) | Files that belong to the workspace |
 | [Connections](connections.md) | External WMS and WFS servers |
-| [History](history.md) | Saved versions, preview link, production |
+| [History](history.md) | Versions, publishing, and production |
 | [Export](share-and-export.md) | Save the map or the notebook to a file |
-| [Status](share-and-export.md) | Who can see the workspace, and publishing |
 | [Design](appearance.md) | Colours and fonts of the workspace |
-| [Workspace](workspace-settings.md) | Name, address, cover, members |
+| [Workspace](workspace-settings.md) | Name, address, cover, members, and who can see the workspace |
 
 Drag the edge of the panel to resize it. Use the small arrow on that edge, or the button at the bottom of the strip, to hide or show the panel.
 

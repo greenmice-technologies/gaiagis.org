@@ -11,11 +11,11 @@ appScreen:
 contentStatus: needs-review
 ---
 
-**Status** and **Export** are two panels on the left strip of the [editor](workspace-editor.md). **Preview** is in the top bar.
+**Private** and **Public** are in [Workspace settings](workspace-settings.md). Publishing and the published link are in the [History](history.md) panel. File exports are the **Export** panel on the left strip. **Preview** is in the top bar.
 
 ## Who can see this workspace
 
-Open the **Status** panel. **Private** and **Public** say who can open the workspace. **Draft** and **Published** say whether that choice is live.
+Open the **Workspace** panel. **Private** and **Public** say who can open the workspace. **Draft** and **Published** say whether that choice is live.
 
 | Choice | Who can open it |
 | --- | --- |
@@ -26,7 +26,7 @@ People in the organization can open a private workspace according to their role:
 
 A published public workspace has its own address, built from its **Slug**. Set the slug in [Workspace settings](workspace-settings.md). The panel then shows the **Published link**, with **Copy** and a button that opens it. A public draft explains that the link appears after you publish.
 
-The panel also holds the publishing options for a public workspace: a **Revision name**, the artifacts to produce (**HTML**, **Geospatial PDF**, **GeoTIFF**), **Freeze data and layouts** (a switch: it keeps the data and print layouts as they are now, so production runs from this version), and the **Publish** button.
+The **History** view also holds the publishing options for a public workspace: a **Revision name**, the artifacts to produce (**HTML**, **Geospatial PDF**, **GeoTIFF**), **Freeze data and layouts**, and the **Publish** button. A private workspace tells you to set it to Public first.
 
 **Publish** first asks you to confirm. The dialog lists the address where the workspace becomes visible, the version name (automatic when left empty), the files that will be produced, whether data and layouts are frozen, and whether unsaved changes are saved first. After you confirm, the panel shows *Publishing…*, then *Published at* the time with **Copy** and **Open** for the link. If publishing fails, nothing is published and the panel says so next to the button.
 
@@ -38,7 +38,7 @@ To let someone else check a draft, use **Copy preview link** in the [History](hi
 
 ## Export
 
-Open the **Export** panel and choose what to save.
+Open the **Export** panel from the strip on the left and choose what to save. The address `?panel=export` opens the same panel.
 
 **Workspace**
 

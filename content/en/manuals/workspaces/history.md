@@ -13,7 +13,7 @@ Open the **History** panel from the strip on the left of the [editor](workspace-
 
 ## Save a version
 
-Select **Save version**. Gaia stores the workspace as it is now and adds the version to the list, with the date and the name of who saved it.
+Select **Save version**. Gaia asks for a version name, which is required and unique in this workspace. **Publish this version** is off until you turn it on. When it is on, choose the files to produce with that version: HTML, Geospatial PDF, and GeoTIFF. Confirming stores the workspace as it is now and adds the version to the list, with the date and the name of who saved it. Turning publish on also makes that version the published one.
 
 A version is a snapshot kept in the list. It is separate from **Save** in the top bar, which stores your current work.
 
@@ -28,17 +28,13 @@ Open the menu on a version:
 
 **Copy preview link** creates a link to the current draft, before you publish, and copies it. Anyone with the link can open it without an account. If the browser refuses to copy, the message shows the link so you can copy it by hand.
 
-The preview link is not the published link: the published link, shown in the share panel as **Published link**, only works once the workspace is Published and Public.
+The preview link is not the published link. The published link is in this same view, under **Publish**, and only works once the workspace is Published and Public.
 
 The workspace needs a **Slug** first. Set it in [Workspace settings](workspace-settings.md).
 
-## Freeze data and layouts
-
-**Freeze data and layouts** saves a frozen version: the data and the print layouts as they are now. Production runs from a frozen version.
-
 ## Production
 
-Open **Production** to prepare saved layouts, freeze a version, and produce the outputs in one run.
+At the top of the panel, switch between **History** and **Production**. **History** lists versions and holds **Publish**. **Production** prepares saved layouts, freezes a version, and produces the outputs in one run. The History list marks that version **Frozen**. To save the map or the notebook to a file, open the **Export** panel. See [Share, preview, and export](share-and-export.md).
 
 **Prepare templates**
 

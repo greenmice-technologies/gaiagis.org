@@ -81,7 +81,7 @@ In the panel header, **Save as JSON** (file with an arrow) downloads the layout 
 
 ## Styling
 
-A new empty layout starts from the workspace appearance colours and fonts when those are set. If the workspace appearance changes later, Layout Studio can signal it; update the kit and Apply to restyle. In the atlas wizard, **Use workspace colours and fonts** is on by default and puts the workspace colours and fonts on top of the preset; clear it to keep the preset's own look. The accent colour has a colour picker and a hex field. The second tab, **Theme**, holds the design tokens of the layout: the brand colors, the heading, body and mono fonts, and the text sizes. At the top, a palette generator fills the colors from one base color:
+A new empty layout starts from the workspace appearance colours and fonts when those are set. If the workspace appearance changes later, Layout Studio can signal it; update the kit and Apply to restyle. In the atlas wizard, the template proofs and the accent start from the workspace colour (the theme base colour). With no workspace colour they use the theme primary, then the brand colour, then the default blue. **Use workspace colours and fonts** stays off until you turn it on; it then puts the workspace colours and printable fonts on the pages, and a changed accent still wins. The accent colour has a colour picker. The second tab, **Theme**, holds the design tokens of the layout: the brand colors, the heading, body and mono fonts, and the text sizes. At the top, a palette generator fills the colors from one base color:
 
 - Choose the **Base colour** and a **Harmony** (analogous, monochrome, complementary, split-complementary or triadic), then **Generate palette**: the base color becomes the primary, secondary and accent follow the harmony, and the neutrals derive from the primary.
 - **Brand** fills the colors from the brand of the application.
@@ -172,10 +172,10 @@ In the facing-pages view the pages are shown side by side like an open book: the
 ## Save and export
 
 - The top bar shows the state of the layout, for example **Saved**, **Saving…** or **Unsaved changes**. **Save** appears when there is something to save.
-- **Print PDF** produces the PDF and shows it in a preview window, where you can move between pages and zoom. Select **Download PDF** to save it. While the PDF is being produced the toolbar shows the elapsed time and, after a first export in the session, the time that export took as an estimate with a progress bar.
-- **Export images** saves each page as **PNG**, **JPG** or **SVG**, at the resolution set in **Export DPI**. A single page is saved under the name of the layout; with several pages, each file name ends with the page number in the layout.
+- **Print PDF** produces the PDF and shows it in a preview window, where you can move between pages and zoom. Select **Download PDF** to save it on your computer. Gaia also keeps a copy in [Assets](workspaces/assets.md), under **Print / PDF**. While the PDF is being produced the toolbar shows the elapsed time and, after a first export in the session, the time that export took as an estimate with a progress bar.
+- **Export images** saves each page as **PNG**, **JPG** or **SVG**, at the resolution set in **Export DPI**, and keeps a copy in Assets under **Print** and the format. A single page is saved under the name of the layout; with several pages, each file name ends with the page number in the layout.
 
-To export a GeoPDF, a PDF that keeps the map's geographic information, open the command palette with **⌘K** in the editor and choose **Export Geospatial PDF**.
+To export a GeoPDF, a PDF that keeps the map's geographic information, open the command palette with **⌘K** in the editor and choose **Export Geospatial PDF**. A copy is kept in Assets under **Print / GeoPDF**.
 
 The buttons at the top right minimize, enlarge, or close the window.
 

@@ -17,18 +17,18 @@ A new workspace starts with one base layer, **Open Street Map**.
 
 Select **+** (**Add layer**) at the top of the panel:
 
-- **Browse** — files from your computer
 - **Empty Layer** — a new layer to draw on
 - **Layer Group** — a group to organize layers
 - **Layer from Pictures** — one point per photo, placed from the GPS position stored in the photo. While it works, a window blocks the editor and shows how many photos are done, what is happening to the current one (reading its metadata, finding its address, uploading, saving the layer) and about how long is left. Gaia looks up one address per second, so a large set takes a few minutes; keep the tab open. **Cancel** stops it without creating the layer; photos already uploaded stay in the workspace's storage.
-- **Grid**
 - **Add XYZ** — a tiled base map from a URL
 - **Add Vector Tiles** — a vector tile source from a URL (a MapTiler map link, with or without `style.json`, works). The print preview needs a raster URL; if it shows "Invalid key", enter a raster tiles URL in the dialog. A new tile layer is placed below the data layers and becomes the visible base map. The API key in a URL is hidden in the dialog; select the field to read or edit the full URL.
 - **Query layer** — a layer from a query on your data
 
+The search field at the bottom of the panel also has a paperclip control to **Browse** files from your computer.
+
 ## Import files
 
-1. Select **+**, then **Browse**, and choose your files.
+1. Select the paperclip in the search field (**Browse**), and choose your files.
 2. The **Import data** window lists each file and the layers found in it, with the number of features and the coordinate system.
 3. Untick the layers you do not want. Change the coordinate system if Gaia did not detect the right one.
 4. Select **Add to map**. The button shows how many layers are selected, for example **Add to map (3)**.

@@ -180,7 +180,7 @@
     },
     {
       "id": "editor:share",
-      "name": "Status panel (share and publish)",
+      "name": "Publish, inside History",
       "area": "editor",
       "access": "user"
     },

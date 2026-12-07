@@ -14,7 +14,7 @@ A connection is an external map server. Gaia reads WMS and WFS services; it does
 
 ## Add a connection
 
-Paste the address of a WMS or WFS server into the box at the top of the panel, or select **Add connection**.
+Paste the address of a WMS or WFS server into the box at the bottom of the panel, or select **+** (**Add connection**) in that box.
 
 Adding a connection only adds a **source** to the workspace. Nothing appears on the map yet. Open the connection (WMS and WFS can be browsed; other types are stored only) and select a layer to add it to the map.
 
@@ -30,4 +30,4 @@ Layers you add after authentication is set are requested through Gaia, which att
 
 If the server cannot be read, the connection shows the reason, with **Retry** and **Edit connection**. Edit opens the same dialog with the saved name, URL and type, so you fix the address without adding the connection again. Deleting a connection does not remove layers already added to the map.
 
-Use the same box to filter your connections by name.
+The same box filters your connections by name. **+** opens a blank connection.
