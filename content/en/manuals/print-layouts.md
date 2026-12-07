@@ -7,8 +7,8 @@ appScreen:
   - "/project/:id/editor?panel=layouts"
   - "/project/:id/editor?panel=print_layouts"
   - "editor:print-layout"
-contentStatus: needs-review
-verifiedAgainst: "0d477bd0"
+contentStatus: verified
+verifiedAgainst: "099b57a6"
 ---
 
 ## Layouts panel
@@ -172,10 +172,10 @@ In the facing-pages view the pages are shown side by side like an open book: the
 ## Save and export
 
 - The top bar shows the state of the layout, for example **Saved**, **Saving…** or **Unsaved changes**. **Save** appears when there is something to save.
-- **Print PDF** produces the PDF and shows it in a preview window, where you can move between pages and zoom. Select **Download PDF** to save it on your computer. Gaia also keeps a copy in [Assets](workspaces/assets.md), under **Print / PDF**. While the PDF is being produced the toolbar shows the elapsed time and, after a first export in the session, the time that export took as an estimate with a progress bar.
+- **Print PDF** produces the PDF and shows it in a preview window, where you can move between pages and zoom. Select **Download PDF** to save it on your computer. With **Geospatial PDF** on in the document settings, as it is for a new layout, the file is a GeoPDF, a PDF that keeps the map's geographic information. Gaia also keeps a copy in [Assets](workspaces/assets.md), under **Print / GeoPDF** or, with the setting off, **Print / PDF**. While the file is being produced the toolbar shows the seconds elapsed, with **Cancel**.
 - **Export images** saves each page as **PNG**, **JPG** or **SVG**, at the resolution set in **Export DPI**, and keeps a copy in Assets under **Print** and the format. A single page is saved under the name of the layout; with several pages, each file name ends with the page number in the layout.
 
-To export a GeoPDF, a PDF that keeps the map's geographic information, open the command palette with **⌘K** in the editor and choose **Export Geospatial PDF**. A copy is kept in Assets under **Print / GeoPDF**.
+To get a GeoPDF of what the editor map shows, without a layout, open the command palette with **⌘K** in the editor and choose **Export Geospatial PDF**. A copy is kept in Assets under **Print / GeoPDF**.
 
 The buttons at the top right minimize, enlarge, or close the window.
 
