@@ -6,23 +6,24 @@ weight: 110
 appScreen:
   - "/project/:id/editor?panel=history"
   - "editor:production"
-contentStatus: needs-review
+contentStatus: verified
+verifiedAgainst: "099b57a6"
 ---
 
 Open the **History** panel from the strip on the left of the [editor](workspace-editor.md).
 
 ## Save a version
 
-Select **Save version**. Gaia asks for a version name, which is required and unique in this workspace. **Publish this version** is off until you turn it on. When it is on, choose the files to produce with that version: HTML, Geospatial PDF, and GeoTIFF. Confirming stores the workspace as it is now and adds the version to the list, with the date and the name of who saved it. Turning publish on also makes that version the published one.
+Select **Save version**. Gaia asks for a version name, which is required and unique in this workspace. For a **Public** workspace the dialog also has **Publish this version**, off until you turn it on; for a private one it tells you to set the workspace to Public first. When it is on, choose the files to produce with that version: HTML, Geospatial PDF, and GeoTIFF. Confirming stores the workspace as it is now and adds the version to the list, with the date and the name of who saved it. With publish on, the button reads **Publish** and that version becomes the published one.
 
-A version is a snapshot kept in the list. It is separate from **Save** in the top bar, which stores your current work.
+A version is a snapshot kept in the list. It is separate from **Save** in the top bar, which stores your current work. In the list, **Live** marks the published version, and the files produced with a version are links under its name.
 
 ## Go back to a version
 
 Open the menu on a version:
 
 - **Restore** brings that version back into the editor. It replaces what you are editing now. The confirmation names the version and its date, and warns that unsaved changes are lost: save a version first to keep the current state.
-- **Delete** removes the version.
+- **Delete** removes the version and its files. Gaia asks you to confirm; it cannot be undone.
 
 ## Preview link
 
@@ -51,4 +52,4 @@ At the top of the panel, switch between **History** and **Production**. **Histor
 
 **Follow a run**
 
-Each run shows how many outputs are ready (for example *2 of 4 outputs ready*) and, when some failed, how many are *to recover*, above the status of every layout. Open **PDF** or **Quality report** on a finished layout. When a run ends with errors, **Resume unfinished outputs** produces only the missing ones. While a run is active the list refreshes by itself; once it ends it stops.
+Each run shows how many outputs are ready (for example *2 of 4 outputs ready*) and, when some failed, how many are *to recover*, above the status of every layout. Open **PDF** or **Quality report** on a finished layout. When a run ends with errors, **Resume unfinished outputs** produces only the missing ones. While a run is active the list refreshes by itself, and **Cancel** stops the run; once it ends the refresh stops.

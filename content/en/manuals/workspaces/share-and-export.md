@@ -8,14 +8,15 @@ appScreen:
   - "editor:export"
   - "/project/:id/geopdf"
   - "/p/:slug/geopdf"
-contentStatus: needs-review
+contentStatus: verified
+verifiedAgainst: "099b57a6"
 ---
 
 **Private** and **Public** are in [Workspace settings](workspace-settings.md). Publishing and the published link are in the [History](history.md) panel. File exports are the **Export** panel on the left strip. **Preview** is in the top bar.
 
 ## Who can see this workspace
 
-Open the **Workspace** panel. **Private** and **Public** say who can open the workspace. **Draft** and **Published** say whether that choice is live.
+Open the **Workspace** panel, choose **Private** or **Public**, and save. A public workspace is visible outside the organization only after you publish it from the **History** panel.
 
 | Choice | Who can open it |
 | --- | --- |
@@ -24,7 +25,7 @@ Open the **Workspace** panel. **Private** and **Public** say who can open the wo
 
 People in the organization can open a private workspace according to their role: a viewer can read it, a member can edit it, and an admin or owner can change who can see it.
 
-A published public workspace has its own address, built from its **Slug**. Set the slug in [Workspace settings](workspace-settings.md). The panel then shows the **Published link**, with **Copy** and a button that opens it. A public draft explains that the link appears after you publish.
+A published public workspace has its own address, built from its **Slug**. Set the slug in [Workspace settings](workspace-settings.md). The **History** panel then shows the **Published link**, with **Copy** and a button that opens it. A public draft explains that the link appears after you publish.
 
 The **History** view also holds the publishing options for a public workspace: a **Revision name**, the artifacts to produce (**HTML**, **Geospatial PDF**, **GeoTIFF**), **Freeze data and layouts**, and the **Publish** button. A private workspace tells you to set it to Public first.
 
@@ -59,6 +60,6 @@ Each entry has a one-line description of what it produces and for whom. While a 
 
 **Open Geospatial PDF**, in the viewer's **Export** menu, shows the latest stored Geospatial PDF in the browser, with **Download PDF** and a button back to the notebook. The viewer tells apart three situations:
 
-- **Not exported yet**: export one from the map editor.
-- **No access**: you are not allowed to open it. A public address works only after the workspace is published as public.
-- **Could not be loaded**: a connection or server problem. Select **Try again**.
+- No Geospatial PDF has been exported yet: export one from the map editor.
+- You do not have access: you are not allowed to open it. A public address works only after the workspace is published as public.
+- It could not be loaded: a connection or server problem. Select **Try again**.
