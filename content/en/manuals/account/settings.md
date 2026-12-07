@@ -5,7 +5,8 @@ translationKey: "account-settings"
 weight: 30
 appScreen:
   - "/account/settings"
-contentStatus: needs-review
+contentStatus: verified
+verifiedAgainst: "099b57a6"
 ---
 
 Open the user menu at the bottom of the sidebar and select **Settings**.
@@ -39,4 +40,4 @@ The state of the sidebar (collapsed or not) is remembered only in this browser.
 The **More actions** menu at the top right of the profile has two entries:
 
 - **Security** — change your password. See [Security](security.md).
-- **Delete account** — remove your account.
+- **Delete account** — remove your account. Gaia asks you to confirm, then signs you out. It cannot be undone.

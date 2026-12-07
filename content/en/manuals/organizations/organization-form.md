@@ -5,14 +5,15 @@ translationKey: "organization-form"
 weight: 30
 appScreen:
   - "/organizations/:id/edit"
-contentStatus: needs-review
+contentStatus: verified
+verifiedAgainst: "099b57a6"
 ---
 
 Open the [organization page](organization-detail.md) and select **Edit**. Only the owner can edit an organization.
 
 - **Name**
-- **Slug** — the address of the organization, shown after the `@`
-- **Plan** — set by the installation
+- **Slug** — the address of the organization, shown after the `@`. In a personal organization it follows your username
+- **Plan** — the plan that sets the quotas of the organization
 - **Bio** — a short description
 - The **logo** and the **cover picture**
 - **Brand configuration** — the colors and look used when people work in this organization

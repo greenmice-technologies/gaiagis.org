@@ -8,7 +8,8 @@ appScreen:
   - "/account/register"
   - "/account/activate"
   - "/account/reset/request"
-contentStatus: needs-review
+contentStatus: verified
+verifiedAgainst: "099b57a6"
 ---
 
 Open Gaia in your browser. If you are not signed in, you see the **Sign in** page.
@@ -21,6 +22,8 @@ The page shows your installation's logo, name, and main color. Under the name it
 2. Enter your **Password**.
 3. Tick **Remember me** to stay signed in on this browser.
 4. Select **Sign in**.
+
+When the installation has sign-in providers set up, their buttons appear under **Or sign in with**.
 
 After you sign in, Gaia opens your [dashboard](account/dashboard.md).
 
