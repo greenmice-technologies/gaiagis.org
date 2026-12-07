@@ -6,14 +6,14 @@ weight: 30
 appScreen:
   - "/organizations/:id/edit"
 contentStatus: verified
-verifiedAgainst: "099b57a6"
+verifiedAgainst: "b865d80d"
 ---
 
 Open the [organization page](organization-detail.md) and select **Edit**. Only the owner can edit an organization.
 
 - **Name**
 - **Slug** — the address of the organization, shown after the `@`. In a personal organization it follows your username
-- **Plan** — the plan that sets the quotas of the organization
+- **Plan** — the plan that sets the quotas of the organization. It is shown here but you cannot change it: only a platform administrator can
 - **Bio** — a short description
 - The **logo** and the **cover picture**
 - **Brand configuration** — the colors and look used when people work in this organization
