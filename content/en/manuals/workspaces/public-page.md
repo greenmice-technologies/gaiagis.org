@@ -21,7 +21,7 @@ The map has zoom buttons and the attributions of its sources. It has no layer li
 
 ## A map that follows the text
 
-In the notebook, open the menu of a block, select **Bookmark**, and save the map position. As readers scroll, the map moves to the bookmark of the part they are reading. The saved places also appear as dots on the map, and the header counts them as **Map bookmarks**.
+In the notebook, open the menu of a block, select **Bookmark**, and save the map position. As readers scroll, the map moves to the bookmark of the part they are reading. The saved places also appear as dots on the map, and the header counts them as **Map bookmarks**. Words linked to the map highlight their feature when readers point at them, and zoom to it when selected.
 
 ## Buttons
 

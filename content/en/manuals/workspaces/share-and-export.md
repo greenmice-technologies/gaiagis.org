@@ -51,6 +51,7 @@ Open the **Export** panel from the strip on the left and choose what to save. Th
 
 - **HTML (notebook)** saves the notebook as a web page you can share as a file.
 - **PDF (notebook)** saves the notebook as a PDF to print or send.
+- **Print layout (notebook)** sets the notebook on printable pages that you can then edit. See [Notebook](notebook.md#make-a-print-layout-from-the-notebook).
 
 Each entry has a one-line description of what it produces and for whom. While a render or upload runs, the panel shows the stage and the seconds elapsed, with **Cancel**.
 
