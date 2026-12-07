@@ -6,7 +6,7 @@ weight: 20
 contentStatus: needs-review
 ---
 
-A workspace is a stack of layers: the layer at the top of the **Layers** panel is drawn on top of the map. This tutorial shows every way to add a layer from the **+** menu and how to arrange the stack.
+A workspace is a stack of layers: the layer at the top of the **Layers** panel is drawn on top of the map. This tutorial shows every way to add a layer from the add menu and how to arrange the stack.
 
 | | |
 | --- | --- |
@@ -20,7 +20,7 @@ For clarity, the screenshots below hide **Natural Earth Populated Places** (clea
 
 ## 1. The Add layer menu
 
-Select the **+** button next to the search field. The menu lists the actions that create layers:
+Select the box at the bottom of the **Layers** panel. The menu that opens lists the actions that create layers:
 
 ![The Add layer menu](/images/tutorials/02-layers/02-add-layer-menu.png)
 
@@ -33,7 +33,7 @@ Select the **+** button next to the search field. The menu lists the actions tha
 | **Add Vector Tiles** | Adds a vector tile service from a style URL |
 | **Query layer** | Creates a layer from a query on your data |
 
-To import a file from your computer, use the paperclip (**Browse**) in the search field at the bottom of the panel, as in the [first tutorial](01-first-workspace.md).
+To import a file from your computer, use the paperclip (**Browse**) in the same box, as in the [first tutorial](01-first-workspace.md).
 
 ## 2. The base map
 
@@ -49,7 +49,7 @@ The order of the rows is the order of the stack: the first row is on top. Keep t
 
 ## 4. Create an empty layer
 
-Select **+** and then **Empty Layer**. The **New layer** dialog asks for a **Layer name**; enter `Notes` and select **Save**.
+Open the add menu and select **Empty Layer**. The **New layer** dialog asks for a **Layer name**; enter `Notes` and select **Save**.
 
 ![The New layer dialog with the name Notes](/images/tutorials/02-layers/04a-new-layer-name.png)
 
@@ -61,7 +61,7 @@ Use it as a starting point for your own features: choose it with **Edit layer** 
 
 ## 5. Group layers
 
-Select **+** and then **Layer Group**. In the **New group** dialog, enter the **Group name** `Reference data` and select **Save**. A group is a folder with its own visibility checkbox, opacity, and a chevron to collapse it.
+Open the add menu and select **Layer Group**. In the **New group** dialog, enter the **Group name** `Reference data` and select **Save**. A group is a folder with its own visibility checkbox, opacity, and a chevron to collapse it.
 
 ![The new group at the top of the list](/images/tutorials/02-layers/05-layer-group.png)
 
@@ -87,9 +87,9 @@ The template uses `{z}/{x}/{y}` for the tile position. Use `{-y}` for TMS servic
 
 ## 7. Create a layer from text
 
-The search field at the bottom of the panel also accepts data. Paste GeoJSON, KML, GML, WKT, or a URL into it and press Enter: the **Text Layer** dialog opens with your text in an editor. **Format** sets how the text is read, **Copy** copies it, and **Save** continues to the layer name and the import dialog.
+The box at the bottom of the panel also accepts data. Paste GeoJSON, KML, GML, or WKT into it: the **Text Layer** dialog opens with your text in an editor. **Format** sets how the text is read, **Copy** copies it, and **Save** continues to the layer name and the import dialog. To add a file from the web, paste its address into the box and press Enter.
 
-While you type in the field, it also suggests ready-made layers under **Available layers**.
+While you type in the box, it also suggests ready-made layers from the library.
 
 ![The Text Layer dialog](/images/tutorials/02-layers/07c-text-layer-dialog.png)
 
@@ -97,7 +97,7 @@ While you type in the field, it also suggests ready-made layers under **Availabl
 
 ![A layer row with its controls](/images/tutorials/02-layers/08-layer-row.png)
 
-From left to right, a row has the drag grip, the layer type, a visibility checkbox, the name, the opacity percentage, the style button, the attribute table button, and the **⋮** menu. The menu offers **Zoom to layer**, **Attribute table**, **Reproject**, **Export**, **Publish**, **Clone**, **Create Annotation Layer**, **Move to group**, and **Delete**. The [next tutorial](_index.md) uses the attribute table and the style button.
+From left to right, a row has the drag grip, the layer type, a visibility checkbox, the name, the opacity percentage, the style button, the attribute table button, and the **⋮** menu. The menu offers **Zoom to layer**, **Attribute table**, **Reproject**, **Export**, **Publish**, **Clone**, **Copy**, **Diff**, **Create Annotation Layer**, **Move to group**, and **Delete**. The [next tutorial](_index.md) uses the attribute table and the style button.
 
 ## Result
 

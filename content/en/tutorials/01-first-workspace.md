@@ -26,7 +26,7 @@ Gaia creates an empty workspace and opens the editor straight away.
 
 ![The empty editor](/images/tutorials/01-first-workspace/02-empty-editor.png)
 
-- **Left rail.** Eight panels: **Layers**, **Notebook**, **Assets**, **Connections**, **History**, **Export**, **Status**, and **Workspace**. Select a tab to open its panel.
+- **Left rail.** Nine panels: **Layers**, **Notebook**, **Layouts**, **Assets**, **Connections**, **History**, **Export**, **Design**, and **Workspace**. Select a tab to open its panel.
 - **Side panel.** Shows the content of the selected tab. Drag its edge to resize it, or use the arrow on that edge to collapse it.
 - **Map canvas.** The map takes the rest of the window, with a toolbar at the bottom to draw points, lines, polygons, circles, rectangles, text, and symbols, or to select an area to zoom to. Text and symbols are stored as polygon outlines.
 - **Footer.** Projection selector, scale, and the coordinates under the pointer.
@@ -38,7 +38,7 @@ Open the **Workspace** tab and type a new name, for example `World atlas`.
 
 ![The Workspace panel with the name field](/images/tutorials/01-first-workspace/03b-workspace-name.png)
 
-The panel also has the slug, an excerpt, the picture, the language, and the members of the workspace.
+The panel also has the slug, the choice between **Private** and **Public**, an excerpt, the picture, and the language.
 
 ## 4. Choose the projection
 
@@ -52,11 +52,11 @@ Pick **EPSG:4326** from the list. A preview and the projection definition appear
 
 ## 5. Import the GeoPackage
 
-Switch to the **Layers** tab and select the **+** button next to the search field. The menu lists the **Actions** that create or import layers.
+Switch to the **Layers** tab and select the box at the bottom of the panel. The menu that opens lists the actions that create layers.
 
 ![The Add layer menu](/images/tutorials/01-first-workspace/04-add-layer-menu.png)
 
-Select **Browse** and choose `natural_earth.gpkg`. Gaia reads the file in your browser with GDAL and opens the **Import data** dialog.
+To import a file, select the paperclip (**Browse**) in the same box and choose `natural_earth.gpkg`. Gaia reads the file in your browser with GDAL and opens the **Import data** dialog.
 
 ![The Import data dialog listing the five tables of the GeoPackage](/images/tutorials/01-first-workspace/05-import-dialog.png)
 
@@ -72,7 +72,7 @@ The dialog lists every table of the file with its number of features and its sou
 
 All five tables are selected. Use **Deselect all** or the checkboxes to import only some of them, and **Group layers** to put the imported layers into one group. Each table is converted to GeoJSON in the workspace projection.
 
-Select **Add to map**. When the five rows show **Added**, close the dialog.
+Select **Add to map**. The dialog closes and the five layers are on the map.
 
 ## 6. Explore the layers
 
@@ -84,7 +84,7 @@ Open the **⋮** menu of **Natural Earth Countries**.
 
 ![The layer actions menu](/images/tutorials/01-first-workspace/07-layer-actions.png)
 
-The menu offers **Zoom to layer**, **Attribute table**, **Reproject**, **Export**, **Publish**, **Clone**, **Create Annotation Layer**, and **Delete**. Select **Zoom to layer**.
+The menu offers **Zoom to layer**, **Attribute table**, **Reproject**, **Export**, **Publish**, **Clone**, **Copy**, **Diff**, **Create Annotation Layer**, **Move to group**, and **Delete**. Select **Zoom to layer**.
 
 The populated places are labelled, which makes the map crowded. Clear the checkbox of **Natural Earth Populated Places** to hide the layer: hiding does not remove it, and you can show it again at any time.
 
