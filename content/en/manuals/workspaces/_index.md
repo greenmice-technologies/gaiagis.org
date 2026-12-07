@@ -13,12 +13,14 @@ Find and open workspaces:
 - [My workspaces](my-workspaces.md)
 - [Find a workspace](public-workspaces.md)
 - [Workspace viewer](workspace-viewer.md)
+- [Public workspace page](public-page.md)
 
 Work in the editor:
 
 - [Workspace editor](workspace-editor.md)
 - [Layers](layers.md)
 - [Attribute table](attribute-table.md)
+- [Images and georeferencing](raster.md)
 - [Styles](styles.md)
 - [Connections](connections.md)
 - [Assets](assets.md)
