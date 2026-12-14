@@ -9,9 +9,7 @@ contentStatus: verified
 verifiedAgainst: "099b57a6"
 ---
 
-In the [Layers](layers.md) panel, select the **Style** button on a layer. The top of the panel always shows which layer you are editing, as *Layer name / Styles*, and the same name stays in front when you open a rule or a symbol. The panel shows the styles of that layer.
-
-For a **vector tile** layer the same Style panel lists the provider's style layers (grouped by source layer) instead of GeoStyler rules. Select a row to edit colours, sizes, opacity and zoom; **Reset all changes** at the top of the panel restores the provider. Overrides show on the map only — print still uses the provider's raster tiles. Details: [Layers](layers.md).
+In the [Layers](layers.md) panel, select the **Style** button on a layer. The top of the panel always shows which layer you are editing, as *Layer name / Styles*, and the same name stays in front when you open a rule or a symbol. The panel shows the styles of that layer. Vector tile layers have no Style button: they are drawn with the provider's style.
 
 Changes appear on the map as soon as you make them and are saved automatically. A short status line at the bottom of the panel says whether saving is in progress, done, or failed (with a retry). The text style editor is a draft until you save it; **Classify** replaces the rules only when you select **Generate**.
 
@@ -29,7 +27,7 @@ Base maps and tile layers have no rules: they are drawn as their source provides
 
 ## Fixed value or expression
 
-Next to a property control, a two-state button switches between a fixed value and an expression (or a GeoStyler function). Switching back restores the value or expression you had before, for as long as the panel stays open. Vector tile layers use MapLibre expressions; other layers use GeoStyler functions — the button is the same; the expression language is not.
+Next to a property control, a two-state button switches between a fixed value and an expression (a GeoStyler function). Switching back restores the value or expression you had before, for as long as the panel stays open.
 
 ## When print differs from the map
 

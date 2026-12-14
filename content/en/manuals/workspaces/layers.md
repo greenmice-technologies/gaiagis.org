@@ -56,7 +56,7 @@ Each row in the panel has:
 - A checkbox to show or hide the layer.
 - The name. Select it to rename the layer.
 - The opacity, as a percentage.
-- **Style** — see [Styles](styles.md).
+- **Style** — see [Styles](styles.md). A vector tile layer has no Style button.
 - **Attribute table** — see [Attribute table](attribute-table.md).
 - A funnel, when a filter is applied. Select it to edit the filter.
 - **Layer actions**, a menu whose entries depend on the kind of layer.
@@ -70,7 +70,7 @@ Each row in the panel has:
 | **Publish**, **Clone**, **Copy** | Vector, WFS, raster and WMS layers |
 | **Diff** | Vector layers; see [Compare two layers](#compare-two-layers) |
 | **Create Annotation Layer** | Vector and WFS layers |
-| **Add to Notebook**, **Create Atlas** | Layers made from pictures |
+| **Add to Notebook**, **Create Atlas** | Every vector layer, including WFS |
 | **Move to group** | Every layer except groups |
 | **Delete** | Every layer |
 
@@ -78,15 +78,15 @@ Each row in the panel has:
 
 **Clone** freezes a WFS or WMS layer into a snapshot (a GeoJSON layer or an image). **Copy** duplicates a WFS or WMS layer as it is: the copy keeps the same type and stays connected to the OGC endpoint, so you can, for example, give it a different CQL filter. On a vector or raster layer, **Copy** makes an independent copy of the data. A copy is named like the original with `_copy`.
 
-On a tile layer, **Edit tile source…** reopens the source dialog to change its name, URL, raster URL and attributions, and **Clone** adds a hidden copy named "(copy)".
+On a tile layer, **Edit tile source…** reopens the source dialog to change its name, URL, raster URL and attributions, and **Clone** adds a hidden copy named "(copy)". A vector tile layer is drawn with the provider's style. Print and the print preview use the provider's raster tiles.
 
-On a vector tile layer, **Edit style…** opens the same **Style** panel as for other layers. Instead of GeoStyler rules, the list shows the provider's style layers, grouped by source layer (water, roads, places…; background and effects without a source layer appear under **Background and effects**). Each row has a visibility checkbox, a colour swatch when the fill or line colour is fixed, the layer name, and **ƒ** when a value is driven by an expression. Select a row to open that layer with the same label and control rows as the symbolizer editors, where colours, sizes, opacity and zoom range are edited, and expressions are written as JSON or replaced with a fixed value. Changes show on the map as you make them and are saved automatically. The provider's style is never modified: reset on a row, or **Reset all changes** at the top of the panel, goes back to it.
+## Add to Notebook and Create Atlas
 
-The print preview and PDF export still use the provider's own raster tiles, so they do not show these style changes.
+**Add to Notebook** appends the layer at the end of the notebook. On a layer made from pictures, each photo becomes a heading, the picture and its caption, and scrolling the notebook flies the map to that place. On any other vector layer, each feature becomes a heading and its text: the `name`, `title` or `label` attribute, then the `description` or `notes`, or else the other attributes as `name: value` lines. A feature with a position gets the same map bookmark.
 
-## Atlas from pictures
+**Create Atlas** opens the [atlas wizard](../print-layouts.md#atlas-from-a-layer) with this layer already chosen.
 
-On a **Layer from Pictures**, **Create Atlas** opens a wizard. Its optional **Add context text** switch (off by default) sends each photo's coordinates and shooting time through the Gaia server to Open-Meteo and Wikipedia, and drafts a text per page from templates: when the photo was taken and the light of the day, the weather then (Open-Meteo reanalysis, indicative at about 25 km), and the Wikipedia lead when an article matches the place name. Each page ends with a **Sources** line. A photo that already has a description keeps it; all texts stay editable in the print layout afterwards.
+On a **Layer from Pictures**, the wizard's optional **Add context text** switch (off by default) sends each photo's coordinates and shooting time through the Gaia server to Open-Meteo and Wikipedia, and drafts a text per page from templates: when the photo was taken and the light of the day, the weather then (Open-Meteo reanalysis, indicative at about 25 km), and the Wikipedia lead when an article matches the place name. Each page ends with a **Sources** line. A photo that already has a description keeps it; all texts stay editable in the print layout afterwards.
 
 ## Compare two layers
 

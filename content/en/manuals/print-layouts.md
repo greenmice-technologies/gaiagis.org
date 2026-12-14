@@ -42,7 +42,7 @@ On a layer made from pictures a page carries the photograph. On any other vector
 
 The **Properties** step has an **Include overview map** switch, on by default. It adds a full-bleed map after the cover, framed on all located features, with a numbered pin for each; the numbers are those of the entries in the contents list. The map takes one page, or two facing pages in the **Illustrated guide** template, where each page shows its half. It is left out when no feature has a position or when **Show location maps** is off.
 
-The layer's own menu offers **Create Atlas** on layers made from pictures; it opens the same wizard on the **Template** step.
+The layer's own menu offers **Create Atlas** on every vector layer. It opens the same wizard on the **Template** step. The same menu offers **Add to Notebook**, which appends the layer to the notebook: photographs when the layer was made from pictures, and a heading plus the feature's attributes otherwise.
 
 ### Pages tied to a feature
 
